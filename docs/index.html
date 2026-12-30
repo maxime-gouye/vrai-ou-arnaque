@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="format-detection" content="telephone=no, email=no, address=no">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0c0f16">
+<title>Vrai ou arnaque ? Le jeu du jour</title>
+<meta name="description" content="5 messages par jour. Sauras-tu repérer les arnaques ? Un jeu très court, sans compte ni traceur.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Vrai ou arnaque ?">
+<meta property="og:description" content="5 messages par jour. Sauras-tu repérer les arnaques ?">
+<meta property="og:url" content="https://maxime-gouye.github.io/vrai-ou-arnaque/">
+<meta property="og:image" content="https://maxime-gouye.github.io/vrai-ou-arnaque/apercu.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icone.png" type="image/png">
+<link rel="apple-touch-icon" href="icone.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+  <header>
+    <p class="marque">Le Futur Pratique</p>
+    <h1>Vrai ou <em>arnaque ?</em></h1>
+    <p class="sous-titre">5 situations fictives par jour. À toi de flairer le piège.</p>
+    <p class="meta"><span id="numero"></span> <span id="serie" hidden></span></p>
+  </header>
+  <main id="scene">
+    <noscript><p>Ce jeu a besoin de JavaScript.</p></noscript>
+  </main>
+  <p id="annonce" class="cache" aria-live="polite"></p>
+  <footer>
+    <p>Aucun compte, aucun traceur. Tes scores restent sur cet appareil.</p>
+    <p>Messages, expéditeurs, numéros et adresses sont inventés.</p>
+    <button type="button" id="effacer">Effacer mes scores</button>
+  </footer>
+</div>
+<script src="config.js"></script>
+<script src="situations.js"></script>
+<script src="logique.js"></script>
+<script src="telegram.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
